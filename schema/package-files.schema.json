@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/VictorFoulk/reveal.rvl/schema/package-files.schema.json",
+  "title": "RVL Package JSON Files",
+  "$defs": {
+    "manifestJson": {
+      "$ref": "rvl-document.schema.json#/$defs/manifest"
+    },
+    "deckConfigJson": {
+      "$ref": "rvl-document.schema.json#/$defs/config"
+    },
+    "deckSlidesJson": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "slides"],
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "slides": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "rvl-document.schema.json#/$defs/slide"
+          }
+        }
+      }
+    },
+    "metaDocumentJson": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["packageVersion", "generator"],
+      "properties": {
+        "packageVersion": {
+          "const": "1.0.0"
+        },
+        "generator": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}

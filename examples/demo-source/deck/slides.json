@@ -1,0 +1,100 @@
+{
+  "title": "RVL Format Demo",
+  "slides": [
+    {
+      "id": "slide_intro",
+      "title": "RVL Format Demo",
+      "blocks": [
+        {
+          "id": "block_intro_title",
+          "type": "heading",
+          "level": 1,
+          "text": "RVL Format Demo"
+        },
+        {
+          "id": "block_intro_copy",
+          "type": "paragraph",
+          "text": "A .rvl file is a portable reveal.js presentation stored as a ZIP package."
+        }
+      ],
+      "notes": "Open by explaining that the file extension is a ZIP container with a stable internal contract."
+    },
+    {
+      "id": "slide_package_layout",
+      "title": "Package Layout",
+      "blocks": [
+        {
+          "id": "block_layout_heading",
+          "type": "heading",
+          "level": 2,
+          "text": "Required package files"
+        },
+        {
+          "id": "block_layout_copy",
+          "type": "paragraph",
+          "text": "Each package contains manifest.json, deck/slides.json, deck/config.json, themes/theme.css, and meta/document.json."
+        },
+        {
+          "id": "block_layout_image",
+          "type": "image",
+          "assetId": "rvl-package-diagram.svg",
+          "alt": "Diagram showing required RVL package files and optional assets",
+          "caption": "Assets are optional, but every JSON and CSS file shown here is required in version 1.0.0."
+        }
+      ]
+    },
+    {
+      "id": "slide_document_model",
+      "title": "Document Model",
+      "blocks": [
+        {
+          "id": "block_model_heading",
+          "type": "heading",
+          "level": 2,
+          "text": "The logical deck is assembled from package parts"
+        },
+        {
+          "id": "block_model_copy",
+          "type": "paragraph",
+          "text": "The manifest, config, slide title, and ordered slides combine into one validated RVL document."
+        }
+      ],
+      "notes": "Mention that schema/rvl-document.schema.json validates this combined object."
+    },
+    {
+      "id": "slide_blocks",
+      "title": "Slide Blocks",
+      "blocks": [
+        {
+          "id": "block_blocks_heading",
+          "type": "heading",
+          "level": 2,
+          "text": "Version 1.0.0 supports three block types"
+        },
+        {
+          "id": "block_blocks_copy",
+          "type": "paragraph",
+          "text": "Slides are ordered arrays of heading, paragraph, and image blocks. Renderers map those blocks to reveal.js sections."
+        }
+      ]
+    },
+    {
+      "id": "slide_close",
+      "title": "Next Steps",
+      "blocks": [
+        {
+          "id": "block_close_heading",
+          "type": "heading",
+          "level": 2,
+          "text": "Inspect, validate, render"
+        },
+        {
+          "id": "block_close_copy",
+          "type": "paragraph",
+          "text": "Use the source package, JSON schemas, and reference scripts in this repository to build compatible RVL tooling."
+        }
+      ],
+      "notes": "Close by pointing developers to the specification and minimal reference implementation."
+    }
+  ]
+}

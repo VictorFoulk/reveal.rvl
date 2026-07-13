@@ -1,0 +1,21 @@
+{
+  "name": "reveal.rvl",
+  "version": "1.0.0",
+  "description": "Public specification and minimal demo toolkit for the .rvl reveal.js deck package format.",
+  "type": "module",
+  "author": "Victor Foulk",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "demo:create": "node tools/create-demo.mjs",
+    "demo:render": "node tools/render-demo.mjs",
+    "demo": "node tools/demo-server.mjs",
+    "check": "npm run demo:create && npm run demo:render && node tools/validate-demo.mjs"
+  },
+  "dependencies": {
+    "jszip": "^3.10.1",
+    "reveal.js": "^5.2.1"
+  }
+}

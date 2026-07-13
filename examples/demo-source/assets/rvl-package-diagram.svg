@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">RVL package diagram</title>
+  <desc id="desc">A diagram showing required RVL package files and optional assets inside one ZIP package.</desc>
+  <rect width="960" height="540" fill="#ffffff"/>
+  <rect x="54" y="50" width="852" height="440" rx="18" fill="#f7f8f5" stroke="#1f2a2e" stroke-width="4"/>
+  <text x="92" y="112" fill="#1f2a2e" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="700">demo.rvl</text>
+  <text x="92" y="150" fill="#5e6f75" font-family="Inter, Arial, sans-serif" font-size="22">ZIP container</text>
+  <g font-family="Inter, Arial, sans-serif" font-size="24" font-weight="600">
+    <rect x="92" y="200" width="330" height="58" rx="8" fill="#ffffff" stroke="#d8dedb"/>
+    <text x="116" y="237" fill="#1f2a2e">manifest.json</text>
+    <rect x="92" y="278" width="330" height="58" rx="8" fill="#ffffff" stroke="#d8dedb"/>
+    <text x="116" y="315" fill="#1f2a2e">deck/slides.json</text>
+    <rect x="92" y="356" width="330" height="58" rx="8" fill="#ffffff" stroke="#d8dedb"/>
+    <text x="116" y="393" fill="#1f2a2e">deck/config.json</text>
+    <rect x="538" y="200" width="330" height="58" rx="8" fill="#ffffff" stroke="#d8dedb"/>
+    <text x="562" y="237" fill="#1f2a2e">themes/theme.css</text>
+    <rect x="538" y="278" width="330" height="58" rx="8" fill="#ffffff" stroke="#d8dedb"/>
+    <text x="562" y="315" fill="#1f2a2e">meta/document.json</text>
+    <rect x="538" y="356" width="330" height="58" rx="8" fill="#ffffff" stroke="#b23a48" stroke-width="3"/>
+    <text x="562" y="393" fill="#b23a48">assets/... optional</text>
+  </g>
+</svg>
